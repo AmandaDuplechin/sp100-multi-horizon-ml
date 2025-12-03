@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+env/
+venv/
+*.conda
+*.yaml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Models (large binary artifacts)
+models/trained/
+!models/trained/.gitkeep
+
+# Predictions and backtests
+predictions/signals/
+predictions/daily_views/
+backtests/runs/
+!predictions/signals/.gitkeep
+!predictions/daily_views/.gitkeep
+!backtests/runs/.gitkeep
+
+# Kaggle API credentials
+kaggle.json
+
+# Logs
+*.log
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+
